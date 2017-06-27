@@ -30,4 +30,4 @@ GitHub를 이용한 협업 연습 저장소의 위키입니다.
  #문서링크
 [Test1](http://github.com/wizplan/git_test/wiki/Test1)
 [테스트 링크](http://github.com/wizplan/git_test)
-[미생성된 문서](http://github.com/wizplan/git_test/wiki/미생성된 문서)
+[미생성된 문서](http://github.com/wizplan/git_test/wiki/doc)
